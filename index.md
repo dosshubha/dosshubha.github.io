@@ -18,8 +18,8 @@ I work at the interface of computational chemistry, quantum mechanics and machin
 
 ## Selected publications
 
-- P. Bhauriyal, S. Das, T.Heine, **When are Two‐Dimensional Covalent Organic Frameworks Good Electrodes for Lithium Ion Batteries? A Data‐Driven Analysis*, *Advanced Science** **2026**,  e78599
 - S. Das, R. Laplaza, T. Worakul, C. Corminboeuf, **Inverse design of frustrated Lewis pairs for direct catalytic CO₂ hydrogenation: refining and expanding design rules**, *Chemical Science* **2026**, 17, 7071–7081.
+- P. Bhauriyal, S. Das, T.Heine, **When are Two‐Dimensional Covalent Organic Frameworks Good Electrodes for Lithium Ion Batteries? A Data‐Driven Analysis*, *Advanced Science* **2026**,  e78599.
 - E. G. Dongmo, S. Das, F. Moncada, T. Riemer-Wulf, T. Heine, **Prediction of strong Cu(I)–He interaction at open metal sites enables isotope-selective helium adsorption**, *Nature Communications* **2026**, 17, 2952.
 - S. Das, R. Laplaza, J. T. Blaskovits, C. Corminboeuf, **Engineering frustrated Lewis pair active sites in porous organic scaffolds for catalytic CO₂ hydrogenation**, *Journal of the American Chemical Society* **2024**, 146, 15806–15814.
 - S. Das, R. Laplaza, J. T. Blaskovits, C. Corminboeuf, **Mapping active site geometry to activity in immobilized frustrated Lewis pair catalysts**, *Angewandte Chemie International Edition* **2022**, 61, e202202727.
